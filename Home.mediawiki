@@ -1,5 +1,3 @@
-#summary Person Finder Wiki top page.
-
 = Person Finder Wiki =
 
 Person Finder is a searchable missing person database written in Python and hosted on App Engine.
