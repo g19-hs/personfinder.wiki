@@ -1,4 +1,4 @@
-Instead of using [XML-based write API](DataAPI.md), you can also use CSV import tool to import your data into a Person Finder repository if you maintain your data in a spreadsheet or other database that support CSV export. Visit the following URL with <font color='#a00'><i>repository</i></font> replaced with the repository ID to which you want to import your data.
+Instead of using [XML-based write API](DataAPI), you can also use CSV import tool to import your data into a Person Finder repository if you maintain your data in a spreadsheet or other database that support CSV export. Visit the following URL with <font color='#a00'><i>repository</i></font> replaced with the repository ID to which you want to import your data.
 
 > `https://www.google.org/personfinder/`<font color='#a00'><i>repository</i></font>`/api/import`
 

@@ -3,7 +3,7 @@
 
 **What is Google Person Finder?**
 
-Google Person Finder is a web application that allows individuals to post and search for the status of relatives or friends affected by a disaster.  The program has an [API](DataAPI.md) based on the [PFIF](http://zesty.ca/pfif) open standard which lets press agencies, non-governmental agencies and others to contribute to the database and receive updates. In addition, websites can choose to embed Google Person Finder as a gadget on their own pages.  Google Person Finder is open source software running on the Google App Engine platform, and it has been launched in multiple languages.
+Google Person Finder is a web application that allows individuals to post and search for the status of relatives or friends affected by a disaster.  The program has an [API](DataAPI) based on the [PFIF](http://zesty.ca/pfif) open standard which lets press agencies, non-governmental agencies and others to contribute to the database and receive updates. In addition, websites can choose to embed Google Person Finder as a gadget on their own pages.  Google Person Finder is open source software running on the Google App Engine platform, and it has been launched in multiple languages.
 <br />
 
 **When and why did Google build Google Person Finder?**

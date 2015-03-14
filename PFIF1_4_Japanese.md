@@ -90,7 +90,7 @@ PFIFレポジトリがオリジナルレコードやクローンレコードを�
 
   * `expiry_date` から60日以内にPFIFレポジトリおよびそのバックアップの中に存在するPERSONレコードおよび関連づけられたNOTEレコードは、永久かつ復旧不可能な方法ですべて削除されなければなりません。ただし、前項で説明したプレースホルダーを作成するのに必要な `person_record_id`、`source_date`、`entry_date`、そして`expiry_date` は除きます。
 
-ユーザーからのオリジナルレコードの削除要請があった場合、PFIFレポジトリは `expiry_date` を現在時刻に設定します。（ [前述](#Data_update_mechanism.md)した通り、レポジトリは同時に `source_date` と`entry_date` も現在時刻に設定します。）上記の expiry mechanism により、オリジナルオリジナルレポジトリで削除されたレコードは、他の連動したPFIFレポジトリにおいても順次削除されます。
+ユーザーからのオリジナルレコードの削除要請があった場合、PFIFレポジトリは `expiry_date` を現在時刻に設定します。（ [前述](#Data_update_mechanism)した通り、レポジトリは同時に `source_date` と`entry_date` も現在時刻に設定します。）上記の expiry mechanism により、オリジナルオリジナルレポジトリで削除されたレコードは、他の連動したPFIFレポジトリにおいても順次削除されます。
 
 # データモデル #
 レコードには二つの種類があります。PERSONレコードは人物を特定するための情報です。NOTEレコードは人物の現在の状況です。それぞれのNOTEレコードは特定のPERSONレコードに属しますが、PERSONレコードは複数のNOTEレコードを持つことができます。
@@ -112,10 +112,10 @@ _レコード自体に関するメタデータ（9項目）_
     * レコードを一意に指定する識別子であり、小文字のASCIIドメインネーム、それに続くスラッシュ(/)、そしてローカル識別子、から成ります。ドメインネームはこのレコードに対して権限をもつオリジナルレポジトリを指定します。ローカル識別子のフォーマットはオリジナルレポジトリが決めます。person\_record\_id がアプリケーションのドメイン以外で始まる場合は、そのレコードがクローンレコードであることを意味します。
 
   * `entry_date` (“yyyy-mm-ddThh:mm:ssZ” 形式のASCII文字列 、任意）
-    * UTCにおけるレコードの保存日時（上記、[Incremental export mechanism](#Incremental_export_mechanism.md) を参照）
+    * UTCにおけるレコードの保存日時（上記、[Incremental export mechanism](#Incremental_export_mechanism) を参照）
 
   * `expiry_date` (“yyyy-mm-ddThh:mm:ssZ”形式のASCII文字列、任意）
-    * UTCにおけるレコードの削除日時（上記、[Data expiry mechanism](#Data_expiry_mechanism.md) を参照）
+    * UTCにおけるレコードの削除日時（上記、[Data expiry mechanism](#Data_expiry_mechanism) を参照）
 
   * `author_name` (Unicode文字列、任意）
     * レコードを入力した人のフルネーム

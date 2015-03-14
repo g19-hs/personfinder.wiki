@@ -1,4 +1,4 @@
-| [« back to DeveloperGuide](DeveloperGuide.md) |
+| [« back to DeveloperGuide](DeveloperGuide) |
 |:-----------------------------------------------|
 
 ### How do I safely delete Person entities? ###
@@ -57,4 +57,4 @@ To go back to a clean state, you have to remove the broken line from the file <c
 <h3>Unittests failed to launch</h3>
 If Error is '<code>tools/unit_tests: line 7: nosetests: command not found</code>. It means you did not install <b>Nose</b> for running unittests. Install it using  <code>sudo easy_install nose</code>.<br>
 <br>
-<table><thead><th> <a href='DeveloperGuide.md'>« back to DeveloperGuide</a> </th></thead><tbody>
+<table><thead><th> <a href='DeveloperGuide'>« back to DeveloperGuide</a> </th></thead><tbody>

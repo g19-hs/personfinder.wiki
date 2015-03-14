@@ -1,4 +1,4 @@
-| [« back to DeveloperGuide](DeveloperGuide.md) |
+| [« back to DeveloperGuide](DeveloperGuide) |
 |:-----------------------------------------------|
 
 You can develop on Linux, or Mac OS, or Windows-with-Cygwin.
@@ -75,7 +75,7 @@ You can also run tests like this:<br>
 
 You may see some warning about the version of Python but it is okay to ignore it now.<br>
 <br>
-If you would like to contribute code, please see <a href='HowToDevelop.md'>HowToDevelop</a>.<br>
+If you would like to contribute code, please see <a href='HowToDevelop'>HowToDevelop</a>.<br>
 <br>
 <br>
 <br>
@@ -87,4 +87,4 @@ To create a new repository, go to the administration page at <code>http://localh
 <br>
 If you would like to be able to read and write data in your new repository through the Person Finder API, you will need to create an API key, which you can do at <code>http://localhost:8000/</code><font color='#800'><var>repo</var></font><code>/admin/api_keys</code> (replace <font color='#800'><var>repo</var></font> with your repository identifier).<br>
 <br>
-<table><thead><th> <a href='DeveloperGuide.md'>« back to DeveloperGuide</a> </th></thead><tbody>
+<table><thead><th> <a href='DeveloperGuide'>« back to DeveloperGuide</a> </th></thead><tbody>

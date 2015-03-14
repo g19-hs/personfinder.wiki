@@ -1,4 +1,4 @@
-| [« back to DeveloperGuide](DeveloperGuide.md) |
+| [« back to DeveloperGuide](DeveloperGuide) |
 |:-----------------------------------------------|
 
 ### PFIF entities (person and note) ###
@@ -47,4 +47,4 @@ In the <code>CmpResults.rank()</code> method, matches are ranked by a score base
 <br>
 <br>
 <br>
-<table><thead><th> <a href='DeveloperGuide.md'>« back to DeveloperGuide</a> </th></thead><tbody>
+<table><thead><th> <a href='DeveloperGuide'>« back to DeveloperGuide</a> </th></thead><tbody>

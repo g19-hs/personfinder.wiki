@@ -2,7 +2,7 @@
 
 パーソンファインダーはXMLに基づいた People Finder Interchange Format (PFIF)を用いてレコードの保存および書き出しを行うアプリケーションです。
 
-  * [PFIF 1.4 仕様](PFIF1_4_Japanese.md)
+  * [PFIF 1.4 仕様](PFIF1_4_Japanese)
   * [PFIF FAQと導入ガイドライン (英語)](http://zesty.ca/pfif/faq.html)
 
 <br>

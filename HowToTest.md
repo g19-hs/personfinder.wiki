@@ -1,4 +1,4 @@
-| [« back to DeveloperGuide](DeveloperGuide.md) |
+| [« back to DeveloperGuide](DeveloperGuide) |
 |:-----------------------------------------------|
 
 Every piece of new code, or significant change to existing code, should be accompanied by a corresponding new test or change in a test.  We have two kinds of tests: **unit tests**, which quickly exercise the code that has minimal dependencies, and **system tests**, which attempt to exercise every user-facing page and feature.
@@ -27,4 +27,4 @@ To simulate the actions of a real user, your tests can use the <code>scrape</cod
 <br>
 <br>
 
-<table><thead><th> <a href='DeveloperGuide.md'>« back to DeveloperGuide</a> </th></thead><tbody>
+<table><thead><th> <a href='DeveloperGuide'>« back to DeveloperGuide</a> </th></thead><tbody>

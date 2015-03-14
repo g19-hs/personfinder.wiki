@@ -9,18 +9,18 @@ Person Finder implements the [PFIF](http://zesty.ca/pfif/1.4) data model and pro
 </li><li>Join the <a href='http://groups.google.com/group/personfinder'>public personfinder mailing list</a> to send us your feedback.</li></ul>
 
 <h2>For more information</h2>
-<ul><li><a href='Index.md'>Person Finder Wiki</a>
-</li><li><a href='IndexJapanese.md'>パーソンファインダー Wiki 日本語版</a>
-</li><li><a href='DataAPIChinese.md'>如何使用网上寻人API上传和下载数据</a></li></ul>
+<ul><li><a href='Index'>Person Finder Wiki</a>
+</li><li><a href='IndexJapanese'>パーソンファインダー Wiki 日本語版</a>
+</li><li><a href='DataAPIChinese'>如何使用网上寻人API上传和下载数据</a></li></ul>
 
 </td><td width='2%'>
 </td><td width='49%'>
 
 <h2>Developers</h2>
 <ul><li>Want to customize or improve Person Finder?  See the DeveloperGuide.<br>
-</li><li>Want to embed Person Finder on your own site?  See <a href='Embedding.md'>Embedding</a>.<br>
-</li><li>Want to download from or upload into Person Finder?  See <a href='DataAPI.md'>DataAPI</a> and <a href='RepositoryFeed.md'>RepositoryFeed</a>.<br>
-</li><li>Want to launch your own Person Finder site?  See <a href='Launching.md'>Launching</a>.</li></ul>
+</li><li>Want to embed Person Finder on your own site?  See <a href='Embedding'>Embedding</a>.<br>
+</li><li>Want to download from or upload into Person Finder?  See <a href='DataAPI'>DataAPI</a> and <a href='RepositoryFeed'>RepositoryFeed</a>.<br>
+</li><li>Want to launch your own Person Finder site?  See <a href='Launching'>Launching</a>.</li></ul>
 
 There is a public test instance of Person Finder available at <a href='http://test.googlepersonfinder.appspot.com/'>http://test.googlepersonfinder.appspot.com/</a>.<br>
 <br>

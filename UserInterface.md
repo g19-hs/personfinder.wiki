@@ -1,4 +1,4 @@
-| [« back to DeveloperGuide](DeveloperGuide.md) |
+| [« back to DeveloperGuide](DeveloperGuide) |
 |:-----------------------------------------------|
 
 
@@ -39,4 +39,4 @@ Specifying the <code>small=yes</code> query parameter produces a miniature versi
 All of the stylesheets are in static files in the <code>app/static</code> directory.<br>
 <br>
 <br>
-<table><thead><th> <a href='DeveloperGuide.md'>« back to DeveloperGuide</a> </th></thead><tbody>
+<table><thead><th> <a href='DeveloperGuide'>« back to DeveloperGuide</a> </th></thead><tbody>

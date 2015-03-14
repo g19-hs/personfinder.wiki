@@ -4,7 +4,7 @@ Google网上寻人应用可以存储和导出基于XML的 People Finder Intercha
   * [PFIF 1.4 specification](http://zesty.ca/pfif/1.4)
   * [PFIF FAQ and implementation guidelines](http://zesty.ca/pfif/faq.html)
 
-如果你希望自动检测到Google网上寻人的新数据库，请查看[RepositoryFeed](RepositoryFeed.md)。
+如果你希望自动检测到Google网上寻人的新数据库，请查看[RepositoryFeed](RepositoryFeed)。
 
 <br>
 

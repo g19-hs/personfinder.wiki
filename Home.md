@@ -9,18 +9,18 @@ Person Finder implements the [PFIF](http://zesty.ca/pfif/1.4) data model and pro
   * Join the [public personfinder mailing list](http://groups.google.com/group/personfinder) to send us your feedback.
 
 ## Developers ##
-  * Want to customize or improve Person Finder? See the [DeveloperGuide](DeveloperGuide.md).
-  * Want to embed Person Finder on your own site? See [Embedding](Embedding.md).
-  * Want to download from or upload into Person Finder? See [DataAPI](DataAPI.md) and [RepositoryFeed](RepositoryFeed.md).
-  * Want to launch your own Person Finder site? See [Launching](Launching.md).
+  * Want to customize or improve Person Finder? See the [DeveloperGuide](DeveloperGuide).
+  * Want to embed Person Finder on your own site? See [Embedding](Embedding).
+  * Want to download from or upload into Person Finder? See [DataAPI](DataAPI) and [RepositoryFeed](RepositoryFeed).
+  * Want to launch your own Person Finder site? See [Launching](Launching).
 There is a public test instance of Person Finder available at http://test.googlepersonfinder.appspot.com/.
 
 ## Data Providers ##
-  * Want a simple solution for importing your data into a Person Finder repository? See the [ImportCSV](ImportCSV.md)
+  * Want a simple solution for importing your data into a Person Finder repository? See the [ImportCSV](ImportCSV)
 
 ## Other Resources ##
-  * [TermsOfService](TermsOfService.md) : Terms of Service for the Google Person Finder API
+  * [TermsOfService](TermsOfService) : Terms of Service for the Google Person Finder API
 
 ## Other Languages ##
-  * [网上寻人WIki中文版](IndexChinese.md)
-  * [パーソンファインダーWIki日本語版](IndexJapanese.md)
+  * [网上寻人WIki中文版](IndexChinese)
+  * [パーソンファインダーWIki日本語版](IndexJapanese)

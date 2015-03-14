@@ -78,7 +78,7 @@ You can also run tests like this:
 
 You may see some warning about the version of Python but it is okay to ignore it now.
 
-If you would like to contribute code, please see [GHC11 How To Develop](DeveloperGuideGHC11#How_To_Develop.md).
+If you would like to contribute code, please see [GHC11 How To Develop](DeveloperGuideGHC11#How_To_Develop).
 
 ## Step 5. (optional) Configure your instance ##
 
@@ -90,7 +90,7 @@ When running on localhost, you can create a new instance by  adding a subdomain 
 
 If your application is deployed on appengine, you can access to an admin UI at `http://yourapplication.appspot.com/admin`
 
-| [Top](DeveloperGuideGHC11.md) |
+| [Top](DeveloperGuideGHC11) |
 |:------------------------------|
 
 # How To Develop #
@@ -120,7 +120,7 @@ You can see the files your modified through <code>hg status</code>.<br>
 <br>
 <h2>Testing your changes</h2>
 
-There are two kinds of tests.  When you make a significant change, please add tests for it (see <a href='HowToWriteTests.md'>HowToWriteTests</a> for details).<br>
+There are two kinds of tests.  When you make a significant change, please add tests for it (see <a href='HowToWriteTests'>HowToWriteTests</a> for details).<br>
 <br>
 Run the unit tests with this command:<br>
 <br>
@@ -251,9 +251,9 @@ Then you can update and return to the ghc-dev branch like this:<br>
 
 <h1>Useful Links</h1>
 
-<a href='DeveloperGuideGHC11#Getting_Started.md'>Up to Getting Started</a>
+<a href='DeveloperGuideGHC11#Getting_Started'>Up to Getting Started</a>
 
-<a href='DeveloperGuideGHC11#How_To_Develop.md'>Up to Developer Guide</a>
+<a href='DeveloperGuideGHC11#How_To_Develop'>Up to Developer Guide</a>
 
 <a href='http://goo.gl/uvCXK'>Person Finder Codeathon Overview</a>
 

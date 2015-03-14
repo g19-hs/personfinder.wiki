@@ -1,4 +1,4 @@
-| [« back to DeveloperGuide](DeveloperGuide.md) |
+| [« back to DeveloperGuide](DeveloperGuide) |
 |:-----------------------------------------------|
 
 We use Mercurial (hg) for revision control.  If you're new to Mercurial, try the tutorial at http://hginit.com/.  Mercurial is a distributed RCS, which means that your local machine gets a complete copy of the repository with all its history, and you can commit changes locally before pushing them to the main repository.
@@ -33,7 +33,7 @@ Now you can write code, edit, test, etc.  If you are adding or removing files, u
 <br>
 <h3>Testing your changes</h3>
 
-There are two kinds of tests.  When you make a significant change, please add tests for it (see <a href='HowToTest.md'>HowToTest</a> for details).<br>
+There are two kinds of tests.  When you make a significant change, please add tests for it (see <a href='HowToTest'>HowToTest</a> for details).<br>
 <br>
 Run the unit tests with this command:<br>
 <br>
@@ -189,4 +189,4 @@ Then you can update and return to the default/release branch like this:<br>
 
 <b>If you do have developer permission for this project</b>, use <code>hg push -f</code> to push your branch into the main repository.  Your reviewer will then merge the change into the default branch.<br>
 <br>
-<table><thead><th> <a href='DeveloperGuide.md'>« back to DeveloperGuide</a> </th></thead><tbody>
+<table><thead><th> <a href='DeveloperGuide'>« back to DeveloperGuide</a> </th></thead><tbody>

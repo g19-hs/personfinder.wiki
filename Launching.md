@@ -1,4 +1,4 @@
-| [« back to DeveloperGuide](DeveloperGuide.md) |
+| [« back to DeveloperGuide](DeveloperGuide) |
 |:-----------------------------------------------|
 
 Here's how to launch Person Finder on your own site.  (Google runs this code at http://google.org/personfinder but you can also run your own completely independent Person Finder site.)
@@ -43,4 +43,4 @@ Visit <a href='http://APPID.appspot.com/REPO/'>http://APPID.appspot.com/REPO/</a
 Visit <a href='http://APPID.appspot.com/REPO/admin'>http://APPID.appspot.com/REPO/admin</a> to adjust the settings for your repository.<br>
 <br>
 <br>
-<table><thead><th> <a href='DeveloperGuide.md'>« back to DeveloperGuide</a> </th></thead><tbody>
+<table><thead><th> <a href='DeveloperGuide'>« back to DeveloperGuide</a> </th></thead><tbody>
