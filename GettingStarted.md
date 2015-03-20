@@ -35,7 +35,6 @@ You will probably be happiest if you do these steps in order.<br>
 </li><li>Mac OS 10.7: <a href='http://www.ellert.se/PKGS/gettext-0.18.1.1/10.7/gettext.pkg.tar.gz'>Download</a>, double-click, and install.<br>
 </li><li>Mac OS 10.8: <a href='http://www.ellert.se/PKGS/gettext-0.18.1.1-u/10.8/gettext.pkg.tar.gz'>Download</a>, double-click, and install.</li></ul>
 
-<br>
 <h2>Step 2. Get the code</h2>
 
 <ul><li>Make a local clone of the code repository with this command.  (This assumes you want to put the code in a directory called <code>pf</code>:<br>
@@ -55,10 +54,8 @@ If this is the first time to run Person Finder on your machine, open a separate 
 <br>
 <blockquote><code>tools/console :8000 -c 'setup_datastore()'</code> <font color='#ccc'># Connects to localhost:8000 and executes setup_datastore()</font></blockquote>
 
-This will connect to your app and create a few example repositories such as "haiti" and "japan".<br>
-<br>
-<br>
-<br>
+This will connect to your app and create a few example repositories such as "haiti" and "japan".
+
 <h2>Step 4. Try the app!</h2>
 
 Now you should be able to use the app by going to <a href='http://localhost:8000/'>http://localhost:8000/</a> in a browser, where you'll see the repositories listed on the left.<br>
@@ -68,10 +65,8 @@ You can also run tests like this:<br>
 
 You may see some warning about the version of Python but it is okay to ignore it now.<br>
 <br>
-If you would like to contribute code, please see <a href='HowToDevelop'>HowToDevelop</a>.<br>
-<br>
-<br>
-<br>
+If you would like to contribute code, please see <a href='HowToDevelop'>HowToDevelop</a>.
+
 <h2>Step 5. (optional) Set up additional repositories</h2>
 
 Person Finder usually has one repository per crisis incident.  Each repository can be customized with a title, set of languages, announcements, and other settings.<br>
