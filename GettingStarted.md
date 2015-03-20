@@ -17,15 +17,15 @@ You will probably be happiest if you do these steps in order.<br>
 <ul><li>All platforms:  <a href='http://pypi.python.org/packages/source/s/setuptools/setuptools-0.6c11.tar.gz#md5=7df2a529a074f613b509fb44feefe74e'>Download</a>, then <code>tar xvfz</code> and <code>sudo python2.7 setup.py install</code>.<br>
 </li><li>Ubuntu: <code>sudo apt-get install python-setuptools</code></li></ul>
 
-<b>Mercurial</b> — for revision control (you may already have this; try running "hg" to check)<br>
-<ul><li>All platforms: Download from <a href='http://mercurial.selenic.com/'>http://mercurial.selenic.com/</a> and install.</li></ul>
+<b>Git</b> — for revision control (you may already have this; try running "git" to check)<br>
+<ul><li>All platforms: Download from <a href='http://git-scm.com/'>http://git-scm.com/</a> and install.</li></ul>
 
 <b>PIL 1.1.7</b> — optional, only needed if you want to test photo uploading locally<br>
 <ul><li>All platforms: <a href='http://effbot.org/downloads/Imaging-1.1.7.tar.gz'>Download</a> then <code>tar xvfz</code> and <code>sudo python2.7 setup.py install</code>.<br>
 </font></li></ul>
 
 <b>Latest App Engine SDK for Python</b>
-<ul><li>All platforms:  Download the <b>Linux</b> zip file (regardless of your platform) from  <a href='http://googleappengine.googlecode.com/files/google_appengine_1.8.8.zip'>google_appengine_1.8.8.zip</a>  and unzip in your home directory.</li></ul>
+<ul><li>All platforms:  Download the <b>Linux</b> zip file (regardless of your platform) of Google App Engine SDK for Python from  <a href='https://cloud.google.com/appengine/downloads'>here</a> and unzip in your home directory.</li></ul>
 
 <b>py.test</b> — for running unit tests<br>
 <ul><li>All platforms: <code>sudo easy_install-2.7 pytest</code></li></ul>
@@ -39,16 +39,9 @@ You will probably be happiest if you do these steps in order.<br>
 <h2>Step 2. Get the code</h2>
 
 <ul><li>Make a local clone of the code repository with this command.  (This assumes you want to put the code in a directory called <code>pf</code>:<br>
-<blockquote><code>hg clone https://googlepersonfinder.googlecode.com/hg pf</code></blockquote></li></ul>
+<blockquote><code>git clone https://github.com/google/personfinder.git pf</code></blockquote></li></ul>
 
-<ul><li>Create a .hgrc file in your HOME directory (or on a Windows system in %USERPROFILE%\Mercurial.ini)  containing the following 2 lines:<br>
-<blockquote><code>[ui]</code> <br>
-<code>username = John Doe &lt;john@example.com&gt;</code></blockquote></li></ul>
-
-Questions about Mercurial?  Check out the <a href='http://mercurial.selenic.com/wiki/QuickStart'>quickstart guide</a>.<br>
-<br>
-<br>
-<h2>Step 3. Initialize the data in the app</h2>
+<h2>Step 3. Run the app locally</h2>
 
 All the following commands should be done from the application directory (the <code>pf</code> directory we created in the previous step).<br>
 <br>
@@ -56,9 +49,9 @@ All the following commands should be done from the application directory (the <c
 
 In one terminal, start a local server with this command:<br>
 <br>
-<blockquote><code>tools/gae run app</code> <font color='#ccc'># Brings up a local dev_appserver, serving on localhost:8000 by default</font></blockquote>
+<blockquote><code>tools/gae run app --port=8000</code> <font color='#ccc'># Brings up a local dev_appserver on port 8000</font></blockquote>
 
-With the app server running, open a separate terminal and enter this command:<br>
+If this is the first time to run Person Finder on your machine, open a separate terminal and enter this command to initialize the datastore:<br>
 <br>
 <blockquote><code>tools/console :8000 -c 'setup_datastore()'</code> <font color='#ccc'># Connects to localhost:8000 and executes setup_datastore()</font></blockquote>
 
