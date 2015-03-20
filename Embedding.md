@@ -1,8 +1,10 @@
 To embed a small version of Person Finder on your own site, use the following HTML code:
 
-> `<iframe src="http://google.org/personfinder/`<font color='#a00'><i>repo</i></font>`/?ui=small"`<br>
-<blockquote><code>    width=400 height=300 frameborder=0</code><br>
-<code>    style="border: dashed 2px #77c"&gt;&lt;/iframe&gt;</code></blockquote>
+<pre>
+    &lt;iframe src="http://google.org/personfinder/<i>repo</i>/?ui=small"
+        width=400 height=300 frameborder=0
+        style="border: dashed 2px #77c"&gt;&lt;/iframe&gt;
+</pre>
 
 (Replace <font color='#a00'><i>repo</i></font> with the appropriate repository name.)<br>
 <br>
