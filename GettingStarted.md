@@ -14,14 +14,14 @@ You will probably be happiest if you do these steps in order.<br>
 </li><li>Mac OS X: the pre-installed Python binaries are at /System/Library/Frameworks/Python.framework/Versions/2.x/bin/python2.x and are symlinked from /usr/bin/python2.x.  If you downloaded and installed a new version, it will be in /Library/Frameworks rather than /System/Library/Frameworks, and you'll need to <code>ln -s /Library/Frameworks/Python.framework/Versions/2.7/bin/python /usr/bin/python2.7</code></li></ul>
 
 <b>Setuptools 0.6c11 and EasyInstall</b> (you may already have this; try running "easy_install" or "easy_install-2.7" to check)<br>
-<ul><li>All platforms:  <a href='http://pypi.python.org/packages/source/s/setuptools/setuptools-0.6c11.tar.gz#md5=7df2a529a074f613b509fb44feefe74e'>Download</a>, then <code>tar xvfz</code> and <code>sudo python2.7 setup.py install</code>.<br>
+<ul><li>All platforms:  <a href='http://pypi.python.org/packages/source/s/setuptools/setuptools-0.6c11.tar.gz#md5=7df2a529a074f613b509fb44feefe74e'>Download</a>, then <code>tar xvfz</code> and <code>sudo python2.7 setup.py install</code> inside the extracted directory.<br>
 </li><li>Ubuntu: <code>sudo apt-get install python-setuptools</code></li></ul>
 
 <b>Git</b> — for revision control (you may already have this; try running "git" to check)<br>
 <ul><li>All platforms: Download from <a href='http://git-scm.com/'>http://git-scm.com/</a> and install.</li></ul>
 
 <b>PIL 1.1.7</b> — optional, only needed if you want to test photo uploading locally<br>
-<ul><li>All platforms: <a href='http://effbot.org/downloads/Imaging-1.1.7.tar.gz'>Download</a> then <code>tar xvfz</code> and <code>sudo python2.7 setup.py install</code>.<br>
+<ul><li>All platforms: <a href='http://effbot.org/downloads/Imaging-1.1.7.tar.gz'>Download</a> then <code>tar xvfz</code> and <code>sudo python2.7 setup.py install</code> inside the extracted directory.<br>
 </font></li></ul>
 
 <b>Latest App Engine SDK for Python</b>
