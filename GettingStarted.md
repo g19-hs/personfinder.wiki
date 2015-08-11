@@ -73,6 +73,30 @@ Person Finder usually has one repository per crisis incident.  Each repository c
 <br>
 To create a new repository, go to the administration page at <code>http://localhost:8000/haiti/admin</code> and next to "Select a repository" choose "Create new...", then fill in the box with a new repository identifier and click Create.  You can then edit the settings page for your newly created repository and click "Save these settings" to save your edits.<br>
 <br>
-If you would like to be able to read and write data in your new repository through the Person Finder API, you will need to create an API key, which you can do at <code>http://localhost:8000/</code><font color='#800'><var>repo</var></font><code>/admin/api_keys</code> (replace <font color='#800'><var>repo</var></font> with your repository identifier).<br>
-<br>
+If you would like to be able to read and write data in your new repository through the Person Finder API, you will need to create an API key, which you can do at <code>http://localhost:8000/</code><font color='#800'><var>repo</var></font><code>/admin/api_keys</code> (replace <font color='#800'><var>repo</var></font> with your repository identifier).
+
+<h2>Step 6. (optional) Run the app on AppEngine</h2>
+
+Sometimes you may want to run your own Person Finder on AppEngine, not locally, because you want to share the server with others, you want to test something which doesn't work locally, etc.
+
+First, create a new AppEngine app in [appengine.google.com](http://appengine.google.com). 
+
+Next, upload your code to AppEngine by this command. Replace my-app-id with the AppEngine app ID of your app just created:
+
+    tools/gae update app -A my-app-id --oauth2 --noauth_local_webserver
+
+If this is the first time to run Person Finder on the AppEngine app, enter this command to initialize the datastore:
+
+    tools/console my-app-id.appspot.com -c 'setup_datastore()'
+
+This will connect to your app and create a few example repositories such as "haiti" and "japan".
+
+Now, your Person Finder is available at: http://my-app-id.appspot.com/
+
+Some tips:
+
+* Person Finder would exceed free quota of AppEngine due to its cron jobs. You can avoid it by temporarily delete app/cron.yaml before uploading.
+* You may need to generate and input your [application specific password](https://security.google.com/settings/security/apppasswords) for tools/console if you have enabled 2-Step-Verification in your Google account.
+* To allow other people to access the admin page of your Person Finder ( http://my-app-id.appspot.com/global/admin ), add them to the admin of your AppEngine app.
+
 <table><thead><th> <a href='DeveloperGuide'>« back to DeveloperGuide</a> </th></thead><tbody>
