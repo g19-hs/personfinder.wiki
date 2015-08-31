@@ -1,6 +1,8 @@
 | [« back to DeveloperGuide](DeveloperGuide) |
 |:-----------------------------------------------|
 
+**The document below is outdated. [GettingStarted](https://github.com/google/personfinder/wiki/GettingStarted) should cover most of the stuff.**
+
 We use Mercurial (hg) for revision control.  If you're new to Mercurial, try the tutorial at http://hginit.com/.  Mercurial is a distributed RCS, which means that your local machine gets a complete copy of the repository with all its history, and you can commit changes locally before pushing them to the main repository.
 
 <br>
