@@ -63,9 +63,11 @@ Now you should be able to use the app by going to <a href='http://localhost:8000
 You can also run tests like this:<br>
 <blockquote><code> tools/all_tests </code></blockquote>
 
-You may see some warning about the version of Python but it is okay to ignore it now.<br>
-<br>
-If you would like to contribute code, please see <a href='HowToDevelop'>HowToDevelop</a>.
+You may see some warning about the version of Python but it is okay to ignore it now.
+
+To make UI localization work, you need to run:
+
+    $ tools/update_messages
 
 <h2>Step 5. (optional) Set up additional repositories</h2>
 
