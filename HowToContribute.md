@@ -1,20 +1,20 @@
 # How to Contribute
 
 The following steps are for Person Finder team members. Fork and send pull request in the standard way if you are not a team member.
-
+<br/><br/>
 1. Set up the developement environment.
-
-. Set up your Git client. Make sure to set your name and email.
-
-  https://help.github.com/articles/set-up-git/
-
-. Install hub commandline tool. 
-  
-  https://github.com/github/hub
-
-. Clone the PF repository. 
-  
-  $ git clone https://github.com/google/personfinder.git pf
+<br/>
+> &nbsp;&nbsp;i. Set up your Git client. Make sure to set your name and email.
+<br/>&nbsp; &nbsp;&nbsp;
+https://help.github.com/articles/set-up-git/
+<br/>
+> &nbsp;ii. Install hub commandline tool. 
+<br/>&nbsp; &nbsp;&nbsp;
+https://github.com/github/hub
+<br/>
+> iii. Clone the PF repository. 
+<br/>&nbsp; &nbsp;&nbsp;
+<code>$ git clone https://github.com/google/personfinder.git pf</code>
    
 
 2. Find an issue to work on, or create a new one
